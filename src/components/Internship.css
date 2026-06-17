@@ -1,0 +1,35 @@
+.internship-list{
+  max-width:1000px;
+  margin:auto;
+  display:flex;
+  flex-direction:column;
+  gap:25px;
+}
+
+.internship-card{
+  background:#1e293b;
+  padding:30px;
+  border-radius:15px;
+  border-left:4px solid #3b82f6;
+  transition:.4s;
+}
+
+.internship-card:hover{
+  transform:translateX(10px);
+  box-shadow:0 10px 25px rgba(59,130,246,.25);
+}
+
+.internship-card h3{
+  color:#3b82f6;
+  margin-bottom:10px;
+}
+
+.internship-card h4{
+  margin-bottom:15px;
+  color:#cbd5e1;
+}
+
+.internship-card p{
+  line-height:1.8;
+  color:#e2e8f0;
+}

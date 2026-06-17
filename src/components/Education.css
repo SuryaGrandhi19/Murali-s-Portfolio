@@ -1,0 +1,77 @@
+#education{
+  padding:100px 10%;
+}
+
+.section-title{
+  text-align:center;
+  margin-bottom:50px;
+  color:#3b82f6;
+}
+
+.education-timeline{
+  max-width:1000px;
+  margin:auto;
+  position:relative;
+}
+
+.education-timeline::before{
+  content:"";
+  position:absolute;
+  left:18px;
+  top:0;
+  width:3px;
+  height:100%;
+  background:#3b82f6;
+}
+
+.education-card{
+  position:relative;
+  padding-left:60px;
+  margin-bottom:40px;
+}
+
+.education-dot{
+  width:18px;
+  height:18px;
+  background:#3b82f6;
+  border-radius:50%;
+  position:absolute;
+  left:10px;
+  top:20px;
+}
+
+.education-content{
+  background:#1e293b;
+  padding:25px;
+  border-radius:15px;
+  transition:.4s;
+}
+
+.education-content:hover{
+  transform:translateX(10px);
+  box-shadow:0 10px 25px rgba(59,130,246,.25);
+}
+
+.education-content h3{
+  color:#3b82f6;
+  margin-bottom:10px;
+}
+
+.education-content h4{
+  color:#e2e8f0;
+  margin-bottom:10px;
+}
+
+.education-year{
+  display:inline-block;
+  background:#2563eb;
+  padding:5px 15px;
+  border-radius:20px;
+  margin-bottom:10px;
+}
+
+.education-score{
+  color:#38bdf8;
+  font-weight:600;
+  margin:10px 0;
+}
